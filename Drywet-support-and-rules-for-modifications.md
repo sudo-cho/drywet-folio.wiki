@@ -1,4 +1,4 @@
-Welcome to the drywet-folio wiki!
+This page is informations about modifications for the project.
 
 ## Adding modifications
 
