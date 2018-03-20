@@ -21,7 +21,7 @@ This part is for Drywet developper only.
 
 In order to submit modifications you need to follow this guideline precisely : 
 
-1. Assign yourself to the corresponding issue. Also move the card in the `In Progress` column in the Projects tab.
+1. Assign yourself to the corresponding issue. Also move the card in the `In progress` column in the Projects tab.
 2. Create a new branch with the following name : `PAGENAME-type-of-modification-NumberOfTheIssue`. Example : `HOME-test-responsive-2`
 3. Fetch the repository using `git fetch`, move to the branch and do the modifications.
 4. Commit and push your modifications. Use the pull request system to ask to submit your issue, use the label `TO CHECK`, link the pull request to the project `Drywet Folio` and assign a tester/admin for validation.
